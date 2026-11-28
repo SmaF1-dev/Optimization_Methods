@@ -183,15 +183,3 @@ py demo.py --func bukin6 --runs 30
 3. Nelder J. A., Mead R. *A Simplex Method for Function Minimization*, The Computer Journal, 1965.
 4. Surjanovic S., Bingham D. *Virtual Library of Simulation Experiments: Test Functions and Datasets* — [Virtual Library of Simulation Experiments](https://www.sfu.ca/~ssurjano/optimization.html)
 5. SciPy documentation, Nelder–Mead implementation — [SciPy: Nelder–Mead](https://docs.scipy.org/doc/scipy/reference/optimize.minimize-neldermead.html)
-
-## Чек-лист перед сдачей
-
-- [x] `optimize(f, bounds, max_nfe, seed, constraints=None, **params)` возвращает требуемый словарь.
-- [x] Внутри `optimize` нет печати и рисования.
-- [x] Все случайные числа зависят от `seed`.
-- [x] Бюджет `10000` вычислений не превышается.
-- [x] `py run.py --func bukin6 --seed 1` даёт успешный результат.
-- [x] Серия из `30` запусков выполняется без ошибок.
-- [x] В `img/` созданы `surface.png`, `contour.png`, `convergence.png`, `boxplot.png`.
-- [x] `functions.py` и `run.py` не изменены.
-- [x] В `demo.py` изменён только предусмотренный `TODO`-блок сравнения компонентов.
